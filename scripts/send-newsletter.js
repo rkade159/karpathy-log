@@ -12,7 +12,10 @@ function load(src) {
 
 const now = load(require("fs").readFileSync("data.js", "utf8"));
 let before = { POSTS: [] };
-try { before = load(execSync("git show HEAD^:data.js", { encoding: "utf8" })); }
+// COMPARE_TO lets a manual run resend posts added since an older commit (default: the previous commit).
+const base = (process.env.COMPARE_TO || "").trim() || "HEAD^";
+if (!/^[\w^~.\/-]+$/.test(base)) { console.error(`Bad COMPARE_TO value: ${base}`); process.exit(1); }
+try { before = load(execSync(`git show ${base}:data.js`, { encoding: "utf8" })); }
 catch (e) { console.log("No previous data.js. Nothing to compare, so no email."); process.exit(0); }
 
 const oldIds = new Set(before.POSTS.map(p => p.id));
@@ -49,7 +52,8 @@ const body = [
 (async () => {
   const res = await fetch("https://api.buttondown.com/v1/emails", {
     method: "POST",
-    headers: { "Authorization": `Token ${key}`, "Content-Type": "application/json" },
+    // Buttondown refuses API sends ("about_to_send") unless this confirmation header is present.
+    headers: { "Authorization": `Token ${key}`, "Content-Type": "application/json", "X-Buttondown-Live-Dangerously": "true" },
     body: JSON.stringify({ subject, body, status: process.env.SEND_MODE === "draft" ? "draft" : "about_to_send" })
   });
   const text = await res.text();

@@ -5,6 +5,11 @@ on:
     branches: [main]
     paths: [data.js]
   workflow_dispatch:
+    inputs:
+      compare_to:
+        description: "Email posts added since this commit (leave empty for the previous commit)"
+        required: false
+        default: ""
 
 jobs:
   send:
@@ -12,11 +17,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 2
+          fetch-depth: 20
       - uses: actions/setup-node@v4
         with:
           node-version: 20
       - name: Email new posts to subscribers
         env:
           BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+          COMPARE_TO: ${{ github.event.inputs.compare_to }}
         run: node scripts/send-newsletter.js
