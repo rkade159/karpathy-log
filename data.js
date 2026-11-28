@@ -7,7 +7,7 @@
 window.SITE = {
   name: "karpathy.log",
   tagline: "An unofficial archive of Andrej Karpathy's public work on AI.",
-  lastChecked: "2026-11-13",
+  lastChecked: "2026-11-28",
   checkEveryDays: 4,
   // Full public address of the site. Used for links in the RSS feed and the emails.
   siteUrl: "https://rkade159.github.io/karpathy-log/",
@@ -18,6 +18,25 @@ window.SITE = {
 };
 
 window.POSTS = [
+  {
+    id: "usaciv",
+    date: "2026-11-26",
+    type: "x",
+    title: "usaciv: the United States as a Civilization-style game map",
+    summary: "Karpathy asked Claude to fill a Civilization-style game map with real data about the US. Claude Opus 5.5 found and parsed the public data itself. After about 7 hours and 45,000 lines of code, the map worked.",
+    points: [
+      "The map uses 31 public data sources, for example the Census, BLS, NOAA and USGS. All data sits on one grid of 25 km hexagons.",
+      "Real data becomes game language. A city's 'gold' is its GDP, and its 'citizens' are its real workforce.",
+      "It has 19 map lenses, a city view for 524 metro areas, and a table view for more than 3,100 counties.",
+      "He used Claude Code on his normal subscription. He says about half of his weekly quota was left after the job."
+    ],
+    tweet: "https://x.com/karpathy/status/2125779541952246039",
+    links: [
+      { label: "Post on X", url: "https://x.com/karpathy/status/2125779541952246039" },
+      { label: "usaciv", url: "https://karpathy.ai/usaciv/" },
+      { label: "HN discussion", url: "https://news.ycombinator.com/item?id=50658997" }
+    ]
+  },
   {
     id: "tristantube",
     date: "2026-11-07",

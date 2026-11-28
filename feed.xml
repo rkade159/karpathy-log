@@ -6,7 +6,14 @@
     <atom:link href="https://rkade159.github.io/karpathy-log/feed.xml" rel="self" type="application/rss+xml"/>
     <description>An unofficial archive of Andrej Karpathy's public work on AI.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 13 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>usaciv: the United States as a Civilization-style game map</title>
+      <link>https://rkade159.github.io/karpathy-log/#post-usaciv</link>
+      <guid isPermaLink="false">karpathy-log-usaciv</guid>
+      <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Karpathy asked Claude to fill a Civilization-style game map with real data about the US. Claude Opus 5.5 found and parsed the public data itself. After about 7 hours and 45,000 lines of code, the map worked.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The map uses 31 public data sources, for example the Census, BLS, NOAA and USGS. All data sits on one grid of 25 km hexagons.&lt;/li&gt;&lt;li&gt;Real data becomes game language. A city's 'gold' is its GDP, and its 'citizens' are its real workforce.&lt;/li&gt;&lt;li&gt;It has 19 map lenses, a city view for 524 metro areas, and a table view for more than 3,100 counties.&lt;/li&gt;&lt;li&gt;He used Claude Code on his normal subscription. He says about half of his weekly quota was left after the job.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href=&quot;https://rkade159.github.io/karpathy-log/#post-usaciv&quot;&gt;Read on karpathy.log&lt;/a&gt; · &lt;a href=&quot;https://x.com/karpathy/status/2125779541952246039&quot;&gt;Post on X&lt;/a&gt; · &lt;a href=&quot;https://karpathy.ai/usaciv/&quot;&gt;usaciv&lt;/a&gt; · &lt;a href=&quot;https://news.ycombinator.com/item?id=50658997&quot;&gt;HN discussion&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>TristanTube: 47,000 videos from one person's favourite channels</title>
       <link>https://rkade159.github.io/karpathy-log/#post-tristantube</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="false">karpathy-log-left-tesla</guid>
       <pubDate>Wed, 13 Jul 2022 12:00:00 GMT</pubDate>
       <description>&lt;p&gt;After five years and a few months on sabbatical, Karpathy left Tesla. He said Autopilot had grown from lane keeping to city streets. He had no concrete plans. He wanted more time for technical work in AI, open source and education.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://rkade159.github.io/karpathy-log/#post-left-tesla&quot;&gt;Read on karpathy.log&lt;/a&gt; · &lt;a href=&quot;https://www.cnbc.com/2022/07/13/tesla-ai-leader-andrej-karpathy-announces-hes-leaving-the-company.html&quot;&gt;CNBC&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Deep Neural Nets: 33 years ago and 33 years from now</title>
-      <link>https://rkade159.github.io/karpathy-log/#post-lecun1989</link>
-      <guid isPermaLink="false">karpathy-log-lecun1989</guid>
-      <pubDate>Mon, 14 Mar 2022 12:00:00 GMT</pubDate>
-      <description>&lt;p&gt;Karpathy reproduced LeCun's 1989 paper on reading handwritten zip codes. It is perhaps the first real use of a network trained end to end with backpropagation. Then he used modern tricks to cut its errors by about 60%.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Training that took days in 1989 took about 90 seconds on his laptop.&lt;/li&gt;&lt;li&gt;He predicts that in 2055 people will rarely train networks from zero. They will adapt large foundation models.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href=&quot;https://rkade159.github.io/karpathy-log/#post-lecun1989&quot;&gt;Read on karpathy.log&lt;/a&gt; · &lt;a href=&quot;https://karpathy.github.io/2022/03/14/lecun1989/&quot;&gt;Blog post&lt;/a&gt; · &lt;a href=&quot;https://github.com/karpathy/lecun1989-repro&quot;&gt;Code&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
